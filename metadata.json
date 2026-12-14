@@ -1,0 +1,6 @@
+{
+  "name": "Orbits Africa",
+  "description": "Video-driven event discovery, travel memories community, and end-to-end trip, hotel, passport, and digital ticket hub across Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
